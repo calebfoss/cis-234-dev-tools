@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+td,
+th {
+  width: 300px;
+  outline: 1px solid #afafaf;
+  padding: 5px;
+}
+
+thead, tbody {
+  display: block;
+}
+
+tbody {
+  overflow: auto;
+  height: 200px;
+}
